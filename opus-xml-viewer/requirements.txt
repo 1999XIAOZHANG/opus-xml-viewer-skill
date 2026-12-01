@@ -1,0 +1,3 @@
+# 解析 XML 用 defusedxml：它封装了标准库的解析器，但禁止实体扩展、不读外部实体。
+# 项目其他部分只依赖 Python 标准库（Python 3.8 及以上）。
+defusedxml>=0.7.1
